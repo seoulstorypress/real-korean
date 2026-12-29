@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Track 06 · Subway Card &amp; Transfer Questions</title>
+  <style>
+    :root { --navy:#142033; --cream:#fbfaf6; --ink:#171c26; --muted:#5c6472; --line:#e4e0d5; --tint:#f3f1ea; --accent:#2a4f82; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo","Noto Sans KR",sans-serif; background:var(--cream); color:var(--ink); line-height:1.5; }
+    .wrap { max-width:560px; margin:0 auto; padding:20px 16px 48px; }
+    .back { display:inline-block; font-size:13px; font-weight:600; color:var(--accent); text-decoration:none; margin-bottom:12px; }
+    .hero { background:var(--navy); color:var(--cream); border-radius:18px; padding:22px 18px; }
+    .eyebrow { font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:#9ec0eb; font-weight:700; }
+    h1 { margin:6px 0 4px; font-size:22px; line-height:1.25; }
+    .sub { font-size:13px; color:#d2dceb; margin:0 0 18px; }
+    .speed-tabs { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:14px; }
+    .tab { border:1px solid rgba(255,255,255,0.22); background:rgba(255,255,255,0.08); color:#e5ecf6; border-radius:12px; padding:11px 10px; font-size:13px; font-weight:700; cursor:pointer; text-align:center; }
+    .tab.active { background:#fff; color:var(--navy); border-color:#fff; }
+    .tab span { display:block; font-size:11px; font-weight:500; opacity:0.8; margin-top:2px; }
+    .play-btn { width:100%; border:0; border-radius:14px; background:#5b94e0; color:#fff; font-size:16px; font-weight:800; padding:15px 16px; cursor:pointer; margin-bottom:12px; display:flex; align-items:center; justify-content:center; gap:8px; }
+    .play-btn:active { opacity:0.9; }
+    audio { width:100%; height:40px; border-radius:10px; }
+    .section { margin-top:26px; }
+    .slabel { display:flex; align-items:center; gap:8px; font-size:11px; font-weight:800; letter-spacing:0.12em; text-transform:uppercase; color:var(--navy); margin-bottom:10px; padding-top:16px; border-top:1px solid var(--line); }
+    .sq { width:9px; height:9px; background:var(--navy); display:inline-block; flex:none; }
+    .line { background:#fff; border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin-bottom:8px; }
+    .line.staff { background:var(--tint); }
+    .who { font-size:11px; font-weight:800; color:var(--accent); letter-spacing:0.04em; }
+    .ko { font-size:17px; font-weight:700; margin-top:2px; }
+    .en { font-size:13px; color:var(--muted); margin-top:3px; }
+    table { width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--line); border-radius:12px; overflow:hidden; font-size:13px; }
+    th, td { padding:10px 10px; text-align:left; border-bottom:1px solid var(--line); }
+    th { font-size:10px; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted); background:var(--tint); }
+    tr:last-child td { border-bottom:0; }
+    .heard { font-weight:800; color:var(--navy); }
+    footer { margin-top:28px; text-align:center; font-size:12px; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← All Tracks</a>
+
+    <div class="hero">
+      <div class="eyebrow">Track 06 · A1 Spoken Korean · p.67</div>
+      <h1>Subway Card &amp; Transfer Questions</h1>
+      <p class="sub">Tap Play below. Starts in 0.8× slow learner speed by default.</p>
+
+      <div class="speed-tabs" role="tablist" aria-label="Playback speed">
+        <button id="btn-slow" class="tab active" type="button" onclick="selectSpeed('slow')">
+          0.8× Slow Audio
+          <span>Default · ≈ 21 sec</span>
+        </button>
+        <button id="btn-normal" class="tab" type="button" onclick="selectSpeed('normal')">
+          1.0× Natural Speed
+          <span>Real life · ≈ 17 sec</span>
+        </button>
+      </div>
+
+      <button id="play-cta" class="play-btn" type="button" onclick="togglePlay()">
+        ▶ Play Track 06 (0.8× Slow)
+      </button>
+
+      <audio id="player" controls preload="auto" playsinline>
+        <source id="audio-src" src="./lesson06-slow-0.8x.mp3" type="audio/mpeg" />
+        Your browser does not support HTML5 audio.
+      </audio>
+    </div>
+
+    <div class="section">
+      <div class="slabel"><span class="sq"></span>The Story · Six Lines</div>
+      <div class="line">
+        <div class="who">민수 · Minsu</div>
+        <div class="ko">저기요, 티머니 카드 충전하고 싶어요.</div>
+        <div class="en">Excuse me, I&#x27;d like to top up my T-money card.</div>
+      </div>
+      <div class="line staff">
+        <div class="who">직원 · Station staff</div>
+        <div class="ko">네, 얼마나 충전해 드릴까요?</div>
+        <div class="en">Sure, how much would you like to charge?</div>
+      </div>
+      <div class="line">
+        <div class="who">민수 · Minsu</div>
+        <div class="ko">일만 원이요. 그리고 2호선 갈아타는 곳이 어디예요?</div>
+        <div class="en">10,000 won. And where do I transfer to Line 2?</div>
+      </div>
+      <div class="line staff">
+        <div class="who">직원 · Station staff</div>
+        <div class="ko">4호선이면 다음 역에서 갈아타세요.</div>
+        <div class="en">From Line 4? Transfer at the next station.</div>
+      </div>
+      <div class="line">
+        <div class="who">민수 · Minsu</div>
+        <div class="ko">몇 번 출구로 나가면 돼요?</div>
+        <div class="en">Which exit should I take?</div>
+      </div>
+      <div class="line staff">
+        <div class="who">직원 · Station staff</div>
+        <div class="ko">3번 출구로 나가세요. 계단 바로 옆이에요.</div>
+        <div class="en">Take Exit 3. It&#x27;s right next to the stairs.</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="slabel"><span class="sq"></span>What You Actually Hear</div>
+      <table>
+        <thead>
+          <tr><th>Written</th><th>You Hear</th><th>Sound Rule</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>갈아타세요</td><td class="heard">가라타세요</td><td>연음 ㄹ→라</td></tr>
+          <tr><td>몇 번 출구</td><td class="heard">멷 뻔 출구</td><td>경음화 ㅂ→ㅃ</td></tr>
+          <tr><td>갈아타는 곳이</td><td class="heard">가라타는 고시</td><td>연음 ㅅ→시</td></tr>
+          <tr><td>계단 바로 옆이에요</td><td class="heard">계단 바로 여피에요</td><td>연음 ㅍ→피</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <footer>© Seoul Story Press · <em>Real Spoken Korean for Adult Beginners</em></footer>
+  </div>
+
+  <script>
+    const player = document.getElementById('player');
+    const srcEl = document.getElementById('audio-src');
+    const btnSlow = document.getElementById('btn-slow');
+    const btnNormal = document.getElementById('btn-normal');
+    const cta = document.getElementById('play-cta');
+    let mode = 'slow';
+
+    function updateCta() {
+      const label = mode === 'slow' ? '0.8× Slow' : '1.0× Natural';
+      cta.textContent = player.paused ? '▶ Play Track 06 (' + label + ')' : '❚❚ Pause (' + label + ')';
+    }
+
+    function selectSpeed(next) {
+      const wasPlaying = !player.paused;
+      mode = next;
+      btnSlow.classList.toggle('active', next === 'slow');
+      btnNormal.classList.toggle('active', next === 'normal');
+      srcEl.src = next === 'slow' ? './lesson06-slow-0.8x.mp3' : './lesson06-normal.mp3';
+      player.load();
+      if (wasPlaying) player.play().catch(() => {});
+      updateCta();
+    }
+
+    function togglePlay() {
+      if (player.paused) {
+        player.play().catch(() => {});
+      } else {
+        player.pause();
+      }
+      updateCta();
+    }
+
+    player.addEventListener('play', updateCta);
+    player.addEventListener('pause', updateCta);
+    player.addEventListener('ended', updateCta);
+  </script>
+</body>
+</html>
